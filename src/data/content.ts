@@ -127,6 +127,14 @@ export const WORK: Work[] = [
     href: '/synckutub/',
   },
   {
+    id: 'taameer',
+    name: 'Taameer DSS',
+    line: 'Construction procurement: the right supplier, order size and reorder date, from your own files.',
+    status: 'Released',
+    type: { big: 'Right supplier. Right time.', small: 'EOQ · AHP · TOPSIS · AI analyst' },
+    href: '/taameer/',
+  },
+  {
     id: 'androidtv',
     name: 'Android TV',
     line: 'Ad-free home screens and light, high-res games for kids.',
@@ -207,7 +215,7 @@ export const EXPERTISE: XpDomain[] = [
     title: 'AI & Software',
     groups: [
       { name: 'Assistants', line: 'Text and voice chatbots, built for LG&CDD and PICIIP', img: '/img/assistant.webp', items: [{ t: 'Custom text & voice chatbots', note: 'Built for Punjab’s LG&CDD and ADB’s PICIIP programme' }] },
-      { name: 'Applications', line: 'SyncKutub, AICEMark, AICE Video Studio', img: '/img/videostudio.webp', items: [{ t: 'Custom desktop & web apps', note: 'SyncKutub, AICEMark, AICE Video Studio' }] },
+      { name: 'Applications', line: 'SyncKutub, Taameer DSS, AICEMark, AICE Video Studio', img: '/img/videostudio.webp', items: [{ t: 'Custom desktop & web apps', note: 'SyncKutub, Taameer DSS, AICEMark, AICE Video Studio' }] },
       { name: 'Video', line: 'Copies any edit’s style onto your footage', img: '/img/video-frames.webp', items: [{ t: 'AI video pipelines', note: 'Reverse-engineer any video and its editing style' }] },
       { name: 'Websites', line: 'Custom websites, live in hours', img: '/img/studio.webp', items: [{ t: 'Custom websites, live in hours' }] },
       { name: 'Android TV', line: 'Launchers and light, high-res kids’ games', type: { big: 'Your TV, your rules.', small: 'Launchers · kids’ games' }, items: [{ t: 'Launcher customisation' }, { t: 'High-res games for kids', note: 'Made to run on low-end TVs' }] },
